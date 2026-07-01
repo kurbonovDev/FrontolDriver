@@ -23,8 +23,8 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(cpr json)
 
-add_executable(FrontolDriver
-        src/main.cpp
+
+add_library(FrontolDriver SHARED
         src/network/HttpClient.cpp
         src/network/PaymentApi.cpp
         src/service/PaymentService.cpp
