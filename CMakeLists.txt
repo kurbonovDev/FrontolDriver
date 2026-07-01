@@ -29,7 +29,6 @@ add_executable(FrontolDriver
         src/network/PaymentApi.cpp
         src/service/PaymentService.cpp
         src/driver/Driver.cpp
-        src/adb/AdbManager.cpp
 )
 
 target_link_libraries(FrontolDriver PRIVATE

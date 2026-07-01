@@ -78,10 +78,10 @@ src
 
 ```cpp
 extern "C"
-const char* KmSale(double amount);
+const char* KmSale(float amount);
 
 extern "C"
-const char* VisaSale(double amount);
+const char* VisaSale(float amount);
 ```
 
 Именно эти функции должны вызываться стороной Frontol.
@@ -102,9 +102,9 @@ Driver:
 Предоставляет методы:
 
 ```cpp
-PaymentResponse km(double amount);
+PaymentResponse km(float amount);
 
-PaymentResponse visa(double amount);
+PaymentResponse visa(float amount);
 ```
 
 Данный класс ничего не знает о работе HTTP.
@@ -211,7 +211,7 @@ Driver.dll
 
 ↓
 
-KmSale(amount)
+KmSale(float)
 
 ↓
 

@@ -57,14 +57,14 @@ DLL экспортирует две функции.
 ## KM Payment
 
 ```cpp
-const char* KmSale(double amount);
+const char* KmSale(float amount);
 ```
 
 ### Параметры
 
 | Имя | Тип | Описание |
 |------|------|----------|
-| amount | double | Сумма операции |
+| amount | float | Сумма операции |
 
 ### Возвращает
 
@@ -93,14 +93,14 @@ JSON строку.
 ## Visa Payment
 
 ```cpp
-const char* VisaSale(double amount);
+const char* VisaSale(float amount);
 ```
 
 ### Параметры
 
 | Имя | Тип | Описание |
 |------|------|----------|
-| amount | double | Сумма операции |
+| amount | float | Сумма операции |
 
 ### Возвращает
 

@@ -9,8 +9,8 @@
 extern "C"
 {
 
-DRIVER_API const char* KmSale(double amount);
+DRIVER_API const char* KmSale(float amount);
 
-DRIVER_API const char* VisaSale(double amount);
+DRIVER_API const char* VisaSale(float amount);
 
 }
