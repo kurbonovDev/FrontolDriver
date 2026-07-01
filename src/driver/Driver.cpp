@@ -9,7 +9,7 @@ using json = nlohmann::json;
 namespace
 {
 
-    const char* executeSale(PaymentType type, double amount)
+    const char* executeSale(PaymentType type, float amount)
     {
         static std::string responseJson;
 
@@ -41,13 +41,13 @@ namespace
 }
 
 extern "C"
-DRIVER_API const char* KmSale(double amount)
+DRIVER_API const char* KmSale(float amount)
 {
     return executeSale(PaymentType::Km, amount);
 }
 
 extern "C"
-DRIVER_API const char* VisaSale(double amount)
+DRIVER_API const char* VisaSale(float amount)
 {
     return executeSale(PaymentType::Visa, amount);
 }
